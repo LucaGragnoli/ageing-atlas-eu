@@ -1,4 +1,4 @@
-# Atlas of Ageing in Europe
+# Atlas of Ageing in the European Union
 
 An interactive atlas of population ageing in the regions of the European Union and the 15 districts (*municipi*) of Rome, in Italian and English.
 
